@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creator's Haven</title>
+  <link rel="stylesheet" href="creators-haven.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ══ SIDEBAR ══ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">
+        <i class="fa-solid fa-palette"></i>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main">Creator's</span>
+        <span class="logo-sub">Haven</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-compass"></i>
+        <span>Explore</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-pen-nib"></i>
+        <span>Commissions</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-masks-theater"></i>
+        <span>Cosplay</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-user-group"></i>
+        <span>Creators</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-regular fa-message"></i>
+        <span>Messages</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-regular fa-heart"></i>
+        <span>Favorites</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-box"></i>
+        <span>Orders</span>
+      </a>
+      <a href="#" class="nav-item">
+        <i class="fa-solid fa-gear"></i>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-promo">
+      <div class="promo-content">
+        <p class="promo-headline">Create.<br>Share.<br>Inspire.</p>
+        <p class="promo-sub">A community<br>for every creator</p>
+      </div>
+      <div class="promo-deco">
+        <i class="fa-solid fa-pen-fancy"></i>
+      </div>
+    </div>
+
+    <div class="sidebar-footer">
+      <button class="theme-toggle">
+        <i class="fa-solid fa-sun"></i>
+        <span>Light Mode</span>
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ══ MAIN WRAPPER ══ -->
+  <div class="main-wrapper">
+
+    <!-- ── TOPBAR ── -->
+    <header class="topbar">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" placeholder="Search for art, creators, commissions…" />
+      </div>
+
+      <div class="topbar-right">
+        <button class="icon-btn" aria-label="Notifications">
+          <i class="fa-regular fa-bell"></i>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge">2</span>
+        </button>
+        <div class="user-avatar" aria-label="Profile">
+          <i class="fa-solid fa-user"></i>
+        </div>
+        <i class="fa-solid fa-chevron-down chev"></i>
+      </div>
+    </header>
+
+    <!-- ── PAGE CONTENT ── -->
+    <main class="page-content">
+
+      <!-- ①  HERO -->
+      <section class="hero">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Welcome to</p>
+          <h1 class="hero-title" style="font-family: 'Poppins'; font-weight: 600;">Creator's <span>Haven</span></h1>
+          <p class="hero-tagline">A space for creators.<br>A place for everyone.</p>
+          <p class="hero-cats">Art &bull; Media &bull; Commissions &bull; Cosplay</p>
+          <div class="hero-actions">
+            <button class="btn btn--primary">
+              Explore Now <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="btn btn--outline">
+              <i class="fa-regular fa-circle-play"></i> How It Works
+            </button>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <div class="illus-glow"></div>
+          <div class="illus-icon">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <div class="illus-deco illus-deco--1"><i class="fa-solid fa-star"></i></div>
+          <div class="illus-deco illus-deco--2"><i class="fa-solid fa-sparkles"></i></div>
+          <div class="illus-deco illus-deco--3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="illus-deco illus-deco--4"><i class="fa-solid fa-paintbrush"></i></div>
+        </div>
+      </section>
+
+      <!-- ②  EXPLORE CATEGORIES -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-label">Explore Categories</h2>
+          <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="cat-grid">
+          <div class="cat-card cat-card--purple">
+            <div class="cat-icon-wrap">
+              <i class="fa-solid fa-pen-fancy"></i>
+            </div>
+            <h3 class="cat-name">Digital Art</h3>
+            <p class="cat-desc">Illustrations, Paintings,<br>Concept Art &amp; more</p>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="cat-card cat-card--pink">
+            <div class="cat-icon-wrap">
+              <i class="fa-solid fa-paintbrush"></i>
+            </div>
+            <h3 class="cat-name">Traditional Art</h3>
+            <p class="cat-desc">Sketches, Paintings,<br>Handmade &amp; more</p>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="cat-card cat-card--blue">
+            <div class="cat-icon-wrap">
+              <i class="fa-solid fa-clapperboard"></i>
+            </div>
+            <h3 class="cat-name">Media &amp; Design</h3>
+            <p class="cat-desc">Video, Animation,<br>Graphics &amp; more</p>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="cat-card cat-card--teal">
+            <div class="cat-icon-wrap">
+              <i class="fa-solid fa-masks-theater"></i>
+            </div>
+            <h3 class="cat-name">Cosplay</h3>
+            <p class="cat-desc">Costumes, Props,<br>Accessories &amp; more</p>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ③  COMMISSION HUB -->
+      <section class="section">
+        <div class="commission-banner">
+          <div class="commission-text">
+            <p class="commission-eyebrow">
+              <i class="fa-solid fa-circle-nodes"></i> Commission Hub
+            </p>
+            <h2 class="commission-title">
+              Bring your ideas to life<br>
+              <span>with talented creators</span>
+            </h2>
+            <ul class="commission-steps">
+              <li><i class="fa-solid fa-circle-check"></i> Post your request</li>
+              <li><i class="fa-solid fa-circle-check"></i> Work with creators</li>
+              <li><i class="fa-solid fa-circle-check"></i> Get custom offers</li>
+              <li><i class="fa-solid fa-circle-check"></i> Receive your masterpiece</li>
+            </ul>
+            <button class="btn btn--primary">
+              Request a Commission <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="commission-art">
+            <div class="clipboard">
+              <div class="clipboard-clip"></div>
+              <div class="clipboard-body">
+                <i class="fa-solid fa-user-pen clipboard-icon"></i>
+              </div>
+              <div class="clipboard-heart"><i class="fa-solid fa-heart"></i></div>
+              <div class="clipboard-pencil"><i class="fa-solid fa-pencil"></i></div>
+            </div>
+            <div class="comm-deco comm-deco--1"><i class="fa-solid fa-star"></i></div>
+            <div class="comm-deco comm-deco--2"><i class="fa-solid fa-star"></i></div>
+            <div class="comm-deco comm-deco--3"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ④  FEATURED CREATORS -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-label">Featured Creators</h2>
+          <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="creators-grid">
+
+          <div class="creator-card">
+            <div class="creator-avatar creator-avatar--1">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="creator-name">Luna Illustrates</p>
+            <p class="creator-role">Digital Artist</p>
+            <div class="creator-rating">
+              <i class="fa-solid fa-star"></i> 4.9
+              <span class="rating-count">(128)</span>
+            </div>
+            <p class="creator-price">&#8369;300</p>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-avatar creator-avatar--2">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="creator-name">SketchyNiko</p>
+            <p class="creator-role">Concept Artist</p>
+            <div class="creator-rating">
+              <i class="fa-solid fa-star"></i> 4.8
+              <span class="rating-count">(95)</span>
+            </div>
+            <p class="creator-price">&#8369;300</p>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-avatar creator-avatar--3">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="creator-name">Mochi Creates</p>
+            <p class="creator-role">2D Animator</p>
+            <div class="creator-rating">
+              <i class="fa-solid fa-star"></i> 4.9
+              <span class="rating-count">(76)</span>
+            </div>
+            <p class="creator-price">&#8369;350</p>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-avatar creator-avatar--4">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="creator-name">Art of Kai</p>
+            <p class="creator-role">Illustrator</p>
+            <div class="creator-rating">
+              <i class="fa-solid fa-star"></i> 4.7
+              <span class="rating-count">(64)</span>
+            </div>
+            <p class="creator-price">&#8369;600</p>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-avatar creator-avatar--5">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="creator-name">Yuki.cos</p>
+            <p class="creator-role">Cosplayer</p>
+            <div class="creator-rating">
+              <i class="fa-solid fa-star"></i> 4.9
+              <span class="rating-count">(112)</span>
+            </div>
+            <p class="creator-price">&#8369;500</p>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ⑤  COSPLAY SPOTLIGHT -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-label">Cosplay Spotlight</h2>
+          <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="cosplay-banner">
+          <div class="cosplay-text">
+            <h2 class="cosplay-title">Be Anyone.<br>Become Extraordinary.</h2>
+            <p class="cosplay-desc">Explore amazing cosplays and connect<br>with passionate cosplayers.</p>
+            <button class="btn btn--white">Explore Cosplay</button>
+          </div>
+          <div class="cosplay-featured">
+            <div class="cosplay-hero-img">
+              <i class="fa-solid fa-masks-theater"></i>
+            </div>
+          </div>
+          <div class="cosplay-sub-grid">
+            <div class="cosplay-sub-card">
+              <div class="cosplay-sub-img"><i class="fa-solid fa-shirt"></i></div>
+              <p>Costumes</p>
+            </div>
+            <div class="cosplay-sub-card">
+              <div class="cosplay-sub-img"><i class="fa-solid fa-shield-halved"></i></div>
+              <p>Props &amp; Accessories</p>
+            </div>
+            <div class="cosplay-sub-card">
+              <div class="cosplay-sub-img"><i class="fa-solid fa-music"></i></div>
+              <p>Performances</p>
+            </div>
+            <div class="cosplay-sub-card">
+              <div class="cosplay-sub-img"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <p>Makeup &amp; Styling</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑥  POPULAR PRODUCTS -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-label">Popular Products</h2>
+          <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="products-grid">
+
+          <div class="product-card">
+            <div class="product-img product-img--1">
+              <i class="fa-solid fa-user-pen"></i>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Custom Portrait</p>
+              <p class="product-creator">Luna Illustrates</p>
+              <div class="product-footer">
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i> 4.9
+                </div>
+                <p class="product-price">&#8369;1,500</p>
+                <button class="cart-icon-btn" aria-label="Add to cart">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img product-img--2">
+              <i class="fa-solid fa-face-smile"></i>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Emotes Pack (6)</p>
+              <p class="product-creator">Dochi Creates</p>
+              <div class="product-footer">
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i> 4.8
+                </div>
+                <p class="product-price">&#8369;800</p>
+                <button class="cart-icon-btn" aria-label="Add to cart">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img product-img--3">
+              <i class="fa-solid fa-dragon"></i>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Anime Poster</p>
+              <p class="product-creator">Art of Kai</p>
+              <div class="product-footer">
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i> 4.9
+                </div>
+                <p class="product-price">&#8369;350</p>
+                <button class="cart-icon-btn" aria-label="Add to cart">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img product-img--4">
+              <i class="fa-solid fa-feather-pointed"></i>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Acrylic Standee</p>
+              <p class="product-creator">Yuki.cos</p>
+              <div class="product-footer">
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i> 4.9
+                </div>
+                <p class="product-price">&#8369;600</p>
+                <button class="cart-icon-btn" aria-label="Add to cart">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img product-img--5">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Scene Illustration</p>
+              <p class="product-creator">SketchyNiko</p>
+              <div class="product-footer">
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i> 4.8
+                </div>
+                <p class="product-price">&#8369;2,200</p>
+                <button class="cart-icon-btn" aria-label="Add to cart">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ⑦  WHY JOIN -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-label">Why Join Creator's Haven?</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon why-icon--purple">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="why-title">Safe &amp; Secure</h3>
+            <p class="why-desc">Your safety is our top priority.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon why-icon--pink">
+              <i class="fa-solid fa-hands-holding-circle"></i>
+            </div>
+            <h3 class="why-title">Support Creators</h3>
+            <p class="why-desc">Empower independent artists and creators.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon why-icon--red">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h3 class="why-title">Community Driven</h3>
+            <p class="why-desc">Join a passionate and friendly community.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon why-icon--teal">
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <h3 class="why-title">Quality Guaranteed</h3>
+            <p class="why-desc">Excellence in every creation.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon why-icon--orange">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <h3 class="why-title">Easy &amp; Convenient</h3>
+            <p class="why-desc">A smooth experience from start to finish.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑧  CTA BANNER -->
+      <section class="cta-banner">
+        <div class="cta-text">
+          <h2 class="cta-title">Join our creative community today!</h2>
+          <p class="cta-sub">Share your passion, discover new talents, and bring your ideas to life.</p>
+          <button class="btn btn--white-filled">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+        <div class="cta-deco">
+          <div class="cta-deco-icon cta-deco-icon--1"><i class="fa-solid fa-star"></i></div>
+          <div class="cta-deco-icon cta-deco-icon--2"><i class="fa-solid fa-sparkles"></i></div>
+          <div class="cta-deco-icon cta-deco-icon--3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        </div>
+      </section>
+
+      <!-- ⑨  FOOTER -->
+      <footer class="footer">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon logo-icon--sm"><i class="fa-solid fa-palette"></i></div>
+            <div class="logo-text">
+              <span class="logo-main">Creator's</span>
+              <span class="logo-sub">Haven</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Create. Share. Inspire.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#">Explore</a>
+          <a href="#">Commissions</a>
+          <a href="#">Cosplay</a>
+          <a href="#">Creators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Guidelines</a>
+          <a href="#">Blog</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Trust &amp; Safety</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Report an Issue</a>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Stay updated with news, events, and offers!</p>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Enter your email" />
+            <button aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </footer>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Creator's Haven. All rights reserved.</p>
+      </div>
+
+    </main><!-- /page-content -->
+  </div><!-- /main-wrapper -->
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const sidebar   = document.getElementById('sidebar');
+    const overlay   = document.getElementById('sidebarOverlay');
+
+    function toggleSidebar() {
+      sidebar.classList.toggle('sidebar--open');
+      overlay.classList.toggle('overlay--visible');
+    }
+    hamburger.addEventListener('click', toggleSidebar);
+    overlay.addEventListener('click', toggleSidebar);
+  </script>
+
+</body>
+</html>
